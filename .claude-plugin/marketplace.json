@@ -1,0 +1,14 @@
+{
+  "name": "atharvabaodhankar",
+  "description": "Claude Code plugins by Atharva Baodhankar",
+  "owner": { "name": "Atharva Baodhankar", "url": "https://github.com/atharvabaodhankar" },
+  "plugins": [
+    {
+      "name": "product-intro-film",
+      "description": "Makes a one-minute product film in code, in the product's own look, voice and sound",
+      "source": "./plugins/product-intro-film",
+      "category": "design",
+      "homepage": "https://github.com/atharvabaodhankar/product-intro-film"
+    }
+  ]
+}

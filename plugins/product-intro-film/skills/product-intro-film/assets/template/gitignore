@@ -1,0 +1,8 @@
+node_modules/
+out/
+# made by the scripts
+public/music.wav
+public/sfx.wav
+public/voice.wav
+public/voice-level.wav
+voice/auditions/

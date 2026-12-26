@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: calm-dark-brand-no-voice
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A finished film of about a minute for a calm, dark, serif-branded on-call paging product, in two sizes
+  (1920x1080 and 1080x1350), with captions and a cover image, made without narration because there is no
+  voice key. It uses the product's own colors and typefaces, does not bounce (the brand says nothing
+  bounces), keeps to the claims the product makes, and the hand-over says plainly that there is no voice,
+  why, and that the maker could not hear the sound.

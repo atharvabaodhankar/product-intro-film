@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Stillwater: quiet until it matters</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<main class="wrap">
+  <img src="logo.svg" alt="Stillwater" width="64">
+  <p class="eyebrow">On-call paging</p>
+  <h1>Quiet until it matters.</h1>
+  <p>Forty alerts fire at 03:12. They are one problem. Stillwater pages one person: the one on call for the service that is actually broken. Everyone else sleeps.</p>
+  <a class="btn" href="/start">Set up a rota</a>
+
+  <section>
+    <p class="eyebrow">03:12, last Tuesday</p>
+    <div class="panel">
+      <div class="row held"><span>api-gateway</span><span>5xx rate 4%</span><span>held</span></div>
+      <div class="row held"><span>checkout</span><span>latency p99 2.1s</span><span>held</span></div>
+      <div class="row held"><span>payments-api</span><span>connection errors</span><span>held</span></div>
+      <div class="row page"><span>payments-db</span><span>replica lag 94s</span><span>paged priya · 11s</span></div>
+      <div class="row"><span>39 more alerts</span><span>grouped into inc_7f3a</span><span class="tag ack">acknowledged 03:14</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>One problem. One page. One person.</h2>
+    <p><strong>Groups.</strong> Alerts with one cause become one incident.</p>
+    <p><strong>Routes.</strong> The page goes to whoever is on call for the failing service.</p>
+    <p><strong>Escalates.</strong> No answer in five minutes, and the next person on the rota is paged.</p>
+    <p><strong>Stays quiet.</strong> Everything below the line waits for a 09:00 digest.</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">For the people who wire it up</p>
+    <h2>One endpoint for every alert you have.</h2>
+    <pre class="panel">POST /v1/alerts
+{ "service": "payments-db", "severity": "critical", "summary": "replica lag 94s" }
+
+→ { "incident": "inc_7f3a", "grouped_with": 39, "paged": "priya@acme.example" }</pre>
+  </section>
+  <p class="eyebrow">stillwater.example</p>
+</main>
+</body>
+</html>

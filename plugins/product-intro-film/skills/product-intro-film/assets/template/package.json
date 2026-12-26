@@ -1,0 +1,27 @@
+{
+  "name": "product-intro-film",
+  "private": true,
+  "description": "A short product film, made in code with Remotion",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "voice": "node scripts/voice.mjs",
+    "stills": "node scripts/stills.mjs",
+    "film": "node scripts/film.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/google-fonts": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.551",
+    "sharp": "^0.35.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

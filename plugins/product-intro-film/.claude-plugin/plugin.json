@@ -1,0 +1,10 @@
+{
+  "name": "product-intro-film",
+  "version": "1.0.0",
+  "description": "Makes a one-minute product film in code: motion graphics, narration, music, sound effects and captions, all in the product's own look and personality.",
+  "author": { "name": "Atharva Baodhankar", "url": "https://github.com/atharvabaodhankar" },
+  "homepage": "https://github.com/atharvabaodhankar/product-intro-film",
+  "repository": "https://github.com/atharvabaodhankar/product-intro-film",
+  "license": "MIT",
+  "keywords": ["video", "motion-graphics", "remotion", "product-video", "launch", "narration"]
+}
