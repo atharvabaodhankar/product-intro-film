@@ -1,7 +1,7 @@
 {
   "name": "product-intro-film",
   "displayName": "Product Intro Film",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Makes a one-minute product film in code: motion graphics, narration, music, sound effects and captions, all in the product's own look and personality.",
   "author": { "name": "Atharva Baodhankar", "url": "https://github.com/atharvabaodhankar" },
   "homepage": "https://github.com/atharvabaodhankar/product-intro-film",

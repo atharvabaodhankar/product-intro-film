@@ -8,7 +8,7 @@ import { after, apiMarks, parts } from '../timeline'
 const lines: [string, string][][] = [
   [
     ['curl ', '#f3f1ff'],
-    ['https://tallystick.onrender.com/v1/records', C.mango],
+    ['https://api.tallystick.baodhankar.com/v1/records', C.mango],
     [' \\', '#8880cc'],
   ],
   [
@@ -29,7 +29,7 @@ const lines: [string, string][][] = [
 const tallLines: [string, string][][] = [
   [
     ['curl ', '#f3f1ff'],
-    ['tallystick.onrender.com/v1/records', C.mango],
+    ['api.tallystick.baodhankar.com/v1/records', C.mango],
     [' \\', '#8880cc'],
   ],
   [
@@ -61,7 +61,7 @@ export function Api() {
   const frozenAt = apiMarks.anchored
   const card = sp(frame, apiMarks.card, S.snappy)
   let seen = 0
-  const size = tall ? 35 : 46
+  const size = tall ? 32 : 43
   return (
     <AbsoluteFill>
       <Drip frame={frame} at={t.from} color={C.blueberry} />
