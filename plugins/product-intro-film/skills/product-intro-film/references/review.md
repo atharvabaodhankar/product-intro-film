@@ -158,7 +158,7 @@ Last, read every string and number on screen against the product's own files, an
 the film folder's README the same way. Late edits are where a misquote slips in.
 
 Finish with the project's own lint and type checks if the film lives in a repository that has them:
-`npx tsc --noEmit` in the film folder at least.
+`npx --no-install tsc --noEmit` in the film folder at least.
 
 ## What cannot be checked by you
 

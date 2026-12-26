@@ -52,6 +52,11 @@ A film takes a while: a test film without narration took about 35 minutes and 21
 - 9:16 and using your own recorded voice are supported in the instructions but have not been tried on a
   full film yet.
 
+## Privacy
+
+The plugin runs on your computer and its author receives none of your data. [PRIVACY.md](PRIVACY.md) lists
+what it reads and which services it contacts.
+
 ## Licences
 
 The skill is [MIT](LICENSE). Two things it relies on have their own terms:
